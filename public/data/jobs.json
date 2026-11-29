@@ -171,7 +171,7 @@
     }
   },
   "searchUsage": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "requests": 2,
     "limit": 24
   },
@@ -188,6 +188,17 @@
     "queryLog": [
       {
         "role": "产品运营",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 15,
+        "unseenResults": 15,
+        "newLinks": 1
+      },
+      {
+        "role": "产品运营",
         "region": "香港",
         "page": 1,
         "sources": [
@@ -196,23 +207,12 @@
         "results": 20,
         "unseenResults": 20,
         "newLinks": 0
-      },
-      {
-        "role": "产品运营",
-        "region": "内地",
-        "page": 1,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 17,
-        "unseenResults": 17,
-        "newLinks": 1
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-11-28T05:26:56.859Z",
+  "updatedAt": "2026-11-29T04:30:41.974Z",
   "mode": "enriched",
   "jobs": [
     {
@@ -309,7 +309,7 @@
       "firstSeenAt": "2026-10-31T03:10:06.428Z",
       "lastSeenAt": "2026-11-02T03:16:10.131Z",
       "retained": true,
-      "retentionReason": "来源访问超时",
+      "retentionReason": "本轮未检索到，保留最近已读取的详情",
       "recheckPending": true,
       "detailAttemptedAt": "2026-11-28T05:26:56.859Z"
     }
@@ -356,7 +356,7 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-11-28T05:26:56.859Z",
+  "searchUpdatedAt": "2026-11-29T04:30:41.974Z",
   "warnings": [],
   "stats": {
     "discovered": 1,
@@ -366,7 +366,7 @@
     "excluded": 1,
     "activePool": 1,
     "historyRetained": 1,
-    "historyRechecked": 1,
+    "historyRechecked": 0,
     "historyArchived": 0,
     "duplicatesRemoved": 0,
     "companies": 1
