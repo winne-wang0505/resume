@@ -27,11 +27,22 @@ try {
     new URL("../tests/fixtures/job-posting.html", import.meta.url),
     "utf8",
   );
-  const job = extractDetail(body, {
+  const extractedJob = extractDetail(body, {
     id: "ui-fixture",
     url: "https://hk.jobsdb.com/job/123456",
     region: "香港",
   }).job;
+  const fixtureNow = new Date();
+  const fixtureDeadline = new Date(
+    fixtureNow.getTime() + 30 * 86400000,
+  );
+  const job = {
+    ...extractedJob,
+    postedAt: fixtureNow.toISOString().slice(0, 10),
+    deadline: fixtureDeadline.toISOString().slice(0, 10),
+    detailFetchedAt: fixtureNow.toISOString(),
+    status: "open-unconfirmed",
+  };
   const data = {
     mode: "enriched",
     updatedAt: new Date().toISOString(),
