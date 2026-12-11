@@ -25,17 +25,18 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 56,
-      "successes": 25,
-      "consecutiveFailures": 0,
+      "attempts": 63,
+      "successes": 27,
+      "consecutiveFailures": 2,
       "failures": {
-        "fields": 13,
-        "network": 18
+        "fields": 17,
+        "network": 18,
+        "robots": 1
       },
-      "lastAttemptAt": "2026-11-30T04:59:49.225Z",
-      "lastFailureKind": "network",
+      "lastAttemptAt": "2026-12-11T12:44:24.395Z",
+      "lastFailureKind": "fields",
       "cooldownUntil": null,
-      "lastSuccessAt": "2026-11-30T04:59:49.225Z"
+      "lastSuccessAt": "2026-12-11T12:44:24.395Z"
     },
     "apple": {
       "name": "苹果招聘",
@@ -171,23 +172,56 @@
     }
   },
   "searchUsage": {
-    "day": "2026-11-30",
-    "requests": 2,
+    "day": "2026-12-11",
+    "requests": 21,
     "limit": 24
   },
   "coverage": {
     "configuredSources": 42,
-    "roleDirections": 1,
+    "roleDirections": 7,
     "regions": 2,
     "pagesLimit": 2,
-    "plannedFirstPages": 2,
-    "requestsThisRun": 2,
-    "dailyRemaining": 22,
+    "plannedFirstPages": 14,
+    "requestsThisRun": 21,
+    "dailyRemaining": 3,
     "partial": false,
-    "paginationRequests": 0,
+    "paginationRequests": 7,
     "queryLog": [
       {
-        "role": "产品运营",
+        "role": "交付",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 18,
+        "unseenResults": 18,
+        "newLinks": 5
+      },
+      {
+        "role": "交付",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 17,
+        "unseenResults": 17,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 13,
+        "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
         "region": "香港",
         "page": 1,
         "sources": [
@@ -198,7 +232,73 @@
         "newLinks": 0
       },
       {
+        "role": "FDE",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 18,
+        "unseenResults": 18,
+        "newLinks": 1
+      },
+      {
+        "role": "FDE",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 0
+      },
+      {
         "role": "产品运营",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 6,
+        "unseenResults": 6,
+        "newLinks": 3
+      },
+      {
+        "role": "产品运营",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 0,
+        "unseenResults": 0,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 15,
+        "unseenResults": 15,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
         "region": "内地",
         "page": 1,
         "sources": [
@@ -206,51 +306,163 @@
         ],
         "results": 13,
         "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 13,
+        "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 1
+      },
+      {
+        "role": "商业",
+        "region": "香港",
+        "page": 2,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 12,
+        "unseenResults": 12,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "香港",
+        "page": 2,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 18,
+        "unseenResults": 18,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "香港",
+        "page": 2,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
+      },
+      {
+        "role": "交付",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-11-30T04:59:49.225Z",
+  "updatedAt": "2026-12-11T12:44:24.395Z",
   "mode": "enriched",
   "jobs": [
     {
-      "id": "28500b5fed37dba27a",
-      "url": "https://www.liepin.com/job/1985621231.shtml",
+      "id": "1815065d562c448ccd",
+      "url": "https://www.liepin.com/a/82712423.shtml",
       "source": "www.liepin.com",
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "region": "内地",
-      "discoveredAt": "2026-11-02T03:16:10.131Z",
-      "searchGroup": "产品运营",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "searchGroup": "交付",
       "demo": false,
-      "title": "旅游度假-商品策略运营专家",
-      "company": "美团",
+      "title": "集团院校招生总监",
+      "company": "某大连培训服务上市公司",
       "countries": [
         "CN"
       ],
-      "city": "上海",
+      "city": "深圳",
       "degree": "本科",
+      "skills": [
+        "英语"
+      ],
       "experience": 3,
-      "salaryMin": 15000,
-      "salaryMax": 30000,
+      "salaryMin": 30000,
+      "salaryMax": 45000,
       "currency": "CNY",
       "salaryPeriod": "月",
-      "postedAt": "2026-11-30T08:19:59+08:00",
-      "description": "美团酒店旅行业务涵盖酒店、民宿、机票、火车票、旅游度假、景点门票等各类住行游品类，通过与产业上下游的深度合作，为用户提供美好的旅游旅行体验。我们积极打造AI友好型组织，使用AI等新技术提升旅游服务的供需匹配效率，更好满足用户个性化、多样化的出游需求。我们持续深耕产业链，用数字化服务助力实体商家高质量经营，探索自有品牌等供给新模式，打造健康的商家生态，保障用户服务体验。为满足用户日益增长的跨境旅行需求，我们将聚焦亚太区域，打造高品质的住宿、交通、游玩等服务矩阵。\n这里有多元的业务布局、持续的成长空间，无论是向往的远方还是眼前的工作，一路都是风景相伴。加入我们，共同为用户创造旅游旅行中的高光时刻！\n\n岗位职责\n\n1.洞察并发掘年轻用户的旅游新需求，围绕“更有趣、更深度、更有特色”的体验，寻找能够满足用户需求的目的地碎片化新玩法产品。前期需要明确商家选型和供给策略。通过制定分目的地的玩法日历，为商务团队提供明确的供给覆盖指引，为供给丰富度负责。\n2. 打通站内外获客渠道，协同产品团队优化导购链路和交易体验，为新品类的流量和转化效率负责。\n3. 通过跟踪、诊断新供给在覆盖、动销、转化、履约数据表现，帮助供给侧看清品类问题，明确做功方向。制定品类发展策略，不断驱动新品类高速高质量增长。\n4.打造新品类服务标杆，不断优化用户履约体验。通过在玩法设计/服务标准/价格竞争力上打造商品优势，不断提升供给质量和品类心智，持续提升新品类规模和线上渗透率。\n\n岗位基本需求\n1. 有3年以上电商/OTA/到店休娱行业的商品运营或品类运营经验，有供给增长或新品类孵化实操经验加分；\n2. 爱玩，会玩，经常旅行且喜欢自己做攻略。喜欢探索徒步/Citywalk/探索小众目的地的新奇特玩法；\n3. 有探索精神，自驱力强。这份工作需要敢于打破常规，跳出固定范式，真正站在用户需求角度寻找供给和服务的新解法。希望你是大胆，有想法且行动力强的。\n4. 数据敏感，能熟练使用数据分析工具（如SQL）进行取数和分析，能够通过数据分析识别用户需求并转化为可执行的运营策略；\n5. 沟通协同力强，能和BD团队紧密配合，也能撬动内外部资源拿到结果。\n\n具备以下者优先\n有商品/品类/商家运营（特别是选品策略）、旅游行业经验者优先。\n\n岗位亮点\n1. 主导新品类1到10的运营全链路：不是成熟业务的螺丝钉，而是创新项目的合伙人，与品类负责人一起把这个品类做大；\n2. 打法自由度高：创新项目没有那么多条条框框，只要能满足用户需求拿回结果，就听谁的，团队开放度高。\n3. 确定性方向：深度游和个性化体验是旅游行业公认的下一个增量，也是业务重点投入的方向；\n4. 团队氛围好。都是年轻人，鼓励探索和试错，团队氛围很和谐，每天欢乐不断。",
-      "skills": [],
+      "postedAt": "2026-12-03T11:01:39+08:00",
+      "description": "职责描述：\n一、战略规划与目标达成\n全面负责国内市场营销与招生，制定并执行年度招生方案，完成集团下达的招生任务。\n落实集团营销指导方案及补充政策，跟踪市场趋势，及时调整招生策略。\n二、团队建设与管理\n管理国内市场与招生团队，建立岗位考核制度，定期为部门、校区招生办及合作代理提供培训指导，提升团队专业能力。\n三、品牌宣传与渠道拓展\n策划实施招生宣传活动，提升品牌知名度；拓展并维护媒体、学校等合作渠道。\n四、数据评估与质量改进\n制定招生系统评估标准，组织校区学期自评与学年评估，提升招生与服务质量。\n收集分析招生数据，评估策略效果并动态优化招生方案。\n五、预算与资源协调\n制定国内招生预算，管控费用支出，确保资源合理使用。\n协调集团内外部资源，开拓维护招生渠道，推动校区招生规模持续增长。\n\n任职要求：\n1.统招本科及以上学历，5 年及以上国际教育行业相关工作经验（优先：有国际学校/院校背景；其次：教培行业）；\n2.熟悉国内教育市场与招生运作模式，掌握市场营销策划、品牌推广及渠道拓展方法。具备数据看板搭建与数据收集能力，能独立完成招生数据的深度分析并并优化策略；\n3.能具有敏锐的市场洞察力和应变能力，能及时调整招生策略，带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述",
       "category": "待核实",
       "fieldEvidence": {
         "title": {
           "method": "schema.org/JobPosting",
           "field": "title",
-          "quote": "旅游度假-商品策略运营专家"
+          "quote": "集团院校招生总监"
         },
         "company": {
           "method": "schema.org/JobPosting",
           "field": "hiringOrganization.name",
-          "quote": "美团"
+          "quote": "某大连培训服务上市公司"
         },
         "countries": {
           "method": "schema.org/JobPosting",
@@ -260,12 +472,16 @@
         "city": {
           "method": "schema.org/JobPosting",
           "field": "jobLocation.address",
-          "quote": "上海"
+          "quote": "深圳"
         },
         "degree": {
           "method": "schema.org/JobPosting",
           "field": "educationRequirements",
           "quote": "本科"
+        },
+        "skills": {
+          "method": "requirements-text",
+          "quote": "带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述"
         },
         "experience": {
           "method": "schema.org/JobPosting",
@@ -275,12 +491,12 @@
         "salaryMin": {
           "method": "schema.org/JobPosting",
           "field": "baseSalary",
-          "quote": "15000"
+          "quote": "30000"
         },
         "salaryMax": {
           "method": "schema.org/JobPosting",
           "field": "baseSalary",
-          "quote": "30000"
+          "quote": "45000"
         },
         "currency": {
           "method": "schema.org/JobPosting",
@@ -295,10 +511,10 @@
         "postedAt": {
           "method": "schema.org/JobPosting",
           "field": "datePosted",
-          "quote": "2026-11-30T08:19:59+08:00"
+          "quote": "2026-12-03T11:01:39+08:00"
         }
       },
-      "detailFetchedAt": "2026-11-30T04:59:52.630Z",
+      "detailFetchedAt": "2026-12-11T12:44:58.601Z",
       "verification": "structured-detail",
       "status": "open-unconfirmed",
       "assessable": true,
@@ -306,69 +522,287 @@
         "deadline"
       ],
       "detailMethod": "structured",
-      "firstSeenAt": "2026-10-31T03:10:06.428Z",
-      "lastSeenAt": "2026-11-02T03:16:10.131Z",
-      "retained": true,
-      "retentionReason": "历史岗位已重新读取公告",
-      "recheckPending": false
+      "firstSeenAt": "2026-12-11T12:44:24.395Z",
+      "lastSeenAt": "2026-12-11T12:44:24.395Z",
+      "retained": false
+    },
+    {
+      "id": "ce4eabf8addbed6b3b",
+      "url": "https://www.liepin.com/job/1986710373.shtml",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "region": "内地",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "searchGroup": "交付",
+      "demo": false,
+      "title": "资深法务顾问（游戏法务BP）-上海/杭州",
+      "company": "网易集团",
+      "countries": [
+        "CN"
+      ],
+      "city": "杭州-滨江区",
+      "degree": "硕士",
+      "skills": [
+        "逻辑思维",
+        "沟通表达",
+        "抗压能力",
+        "英语"
+      ],
+      "experience": 3,
+      "salaryMin": 20000,
+      "salaryMax": 40000,
+      "currency": "CNY",
+      "salaryPeriod": "月",
+      "postedAt": "2026-11-26T16:32:32+08:00",
+      "description": "岗位职责\n1.中、英文合同及相关法律文件的拟定及审核；\n2.为公司重大项目及产品合规性设置提供专业的法律意见及解决方案，并协助业务进行重大项目谈判；\n3.对侵犯公司合法权益的行为进行维权；\n4.为公司业务提供日常法律咨询，防范和控制法律风险；\n5.办理公司相关资质、证书及政府相关审批手续；\n6.结合公司业务需求，就相关法律问题进行研究并提供解决方案。\n\n任职要求\n1.全日制统招硕士及以上法学专业学历（特别优秀者可放宽至本科学历），5年以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；\n6.有英美教育背景或者日语能作为工作语言优先；\n7.有网络游戏、人工智能、或者具备搭建法律工作AI应用体系经验等相关法律工作经验者优先。",
+      "category": "待核实",
+      "fieldEvidence": {
+        "title": {
+          "method": "schema.org/JobPosting",
+          "field": "title",
+          "quote": "资深法务顾问（游戏法务BP）-上海/杭州"
+        },
+        "company": {
+          "method": "schema.org/JobPosting",
+          "field": "hiringOrganization.name",
+          "quote": "网易集团"
+        },
+        "countries": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address.addressCountry",
+          "quote": "[\"CN\"]"
+        },
+        "city": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address",
+          "quote": "杭州-滨江区"
+        },
+        "degree": {
+          "method": "schema.org/JobPosting",
+          "field": "educationRequirements",
+          "quote": "统招本科"
+        },
+        "skills": {
+          "method": "requirements-text",
+          "quote": "以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心；base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃；将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；；理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行"
+        },
+        "experience": {
+          "method": "schema.org/JobPosting",
+          "field": "experienceRequirements",
+          "quote": "3"
+        },
+        "salaryMin": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "20000"
+        },
+        "salaryMax": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "40000"
+        },
+        "currency": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "CNY"
+        },
+        "salaryPeriod": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "月"
+        },
+        "postedAt": {
+          "method": "schema.org/JobPosting",
+          "field": "datePosted",
+          "quote": "2026-11-26T16:32:32+08:00"
+        }
+      },
+      "detailFetchedAt": "2026-12-11T12:44:57.141Z",
+      "verification": "structured-detail",
+      "status": "open-unconfirmed",
+      "assessable": true,
+      "missingFields": [
+        "deadline"
+      ],
+      "detailMethod": "structured",
+      "firstSeenAt": "2026-12-11T12:44:24.395Z",
+      "lastSeenAt": "2026-12-11T12:44:24.395Z",
+      "retained": false
     }
   ],
   "leads": [
     {
-      "id": "5a634e54992ca23aae",
-      "title": "艾默生自动化流体控制(北京)有限公司上海分公司招聘",
+      "id": "3ebddc577d01302a2f",
+      "title": "【千舟资本招聘】-猎聘",
+      "company": null,
+      "region": "内地",
+      "searchGroup": "交付",
+      "category": "待核实",
+      "city": null,
+      "skills": [],
+      "description": "千舟集团成立并扎根于上海，旗下主要有千舟置业、千舟企服和千舟资本等品牌，主要业务分为自持物业租赁、综合设施管理及投资咨询三大业务板块，提供包括房地产开发、房地产评估、企业服务、物业维修改造、及资产评估、收…",
+      "source": "m.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "url": "https://m.liepin.com/company/21405447/",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "verification": "search-result",
+      "demo": false,
+      "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
+      "extractionNotes": {
+        "title": "千舟资本",
+        "headings": [
+          "图像算法\n\n40-60k",
+          "Business Development Manager\n\n20-28k",
+          "地址或联系信息",
+          "公司地址",
+          "图像算法\n\n40-60k",
+          "Business Development Manager\n\n20-28k",
+          "战略客户总监（总监、副总监、高级经理）\n\n50-80k·14薪",
+          "酒店工程顾问\n\n10-20k",
+          "Officer\n\n9-10k",
+          "BD Manager\n\n20-28k",
+          "Automation Tool Developer (VBA)\n\n7-14k",
+          "fa实习生\n\n学生职位\n\n薪资面议"
+        ],
+        "pageKind": "insufficient-structured-fields"
+      },
+      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+    },
+    {
+      "id": "a161066e0aac53b7c8",
+      "title": "【上海 运营经理（游戏/区块链）招聘】-上海游幕网络科技有限公司上海招聘信息-猎聘",
       "company": null,
       "region": "内地",
       "searchGroup": "产品运营",
       "category": "待核实",
       "city": null,
       "skills": [],
-      "description": "快消品产品经理旅游产品经理教育产品开发保险产品开发/项目策划金融产品经理汽车产品规划机械产品规划其他产品职位 ... 数据标注/AI训练师直播运营产品运营直播场控/助播用户运营短视频运营数据运营内容审核AI产品运营内容运营活动运营游戏运营策略运营新媒体运营社区/社群运营海外运营网站编辑网站运营运营专员运营经理/主管运营总监线下拓展运营网站营运管理网店运营网站策划",
+      "description": "猜你喜欢: 创新业务招聘 · 游戏运营（产品运营） · 运营经理（游戏/区块链） 20-40k · 上海-徐汇区 1-3年 本科 招1人 12月7日更新 · 聊一聊 · 收藏 · 微信分享扫码 ·…",
       "source": "www.liepin.com",
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
-      "url": "https://www.liepin.com/company/8037527/",
-      "discoveredAt": "2026-11-20T04:47:13.437Z",
+      "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
       "verification": "search-result",
       "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-11-20T04:47:13.437Z",
-      "retained": true
+      "detailFailure": "来源 robots.txt 不允许自动读取此路径",
+      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+    },
+    {
+      "id": "f81e420474e7d20f99",
+      "title": "【凌博科技】_凌博科技招聘-猎聘",
+      "company": null,
+      "region": "内地",
+      "searchGroup": "FDE",
+      "category": "待核实",
+      "city": null,
+      "skills": [],
+      "description": "凌博科技招聘专场进行时 · 10万起 · 全国 学历不限 经验不限 · 汇聚众多行业名企 · 领导好 发展空间大 五险一金 · 本期新增1005个职位 · 深圳市瑞凯诺科技有限公司 · 【 深圳-大冲…",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "url": "https://www.liepin.com/s/53d5d44d98e248e29e1505bf50956f3c/",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "verification": "search-result",
+      "demo": false,
+      "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
+      "extractionNotes": {
+        "title": "",
+        "headings": [],
+        "pageKind": "insufficient-structured-fields"
+      },
+      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+    },
+    {
+      "id": "f948e106058cbea602",
+      "title": "【漳州台商投资区角美捷印文化用品店(个体工商户)招聘信息】-猎聘",
+      "company": null,
+      "region": "内地",
+      "searchGroup": "商业",
+      "category": "待核实",
+      "city": null,
+      "skills": [],
+      "description": "福建省漳州台商投资区角美镇锦宅村锦宅646号 · 漳州台商投资区角美捷印文化用品店(个体工商户)",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "url": "https://www.liepin.com/company/gs137758007/",
+      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "verification": "search-result",
+      "demo": false,
+      "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
+      "extractionNotes": {
+        "title": "",
+        "headings": [
+          "同行业职位推荐",
+          "热门企业"
+        ],
+        "pageKind": "insufficient-structured-fields"
+      },
+      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
     }
   ],
   "excluded": [
     {
-      "id": "08104b860512c3b4b9",
+      "id": "28500b5fed37dba27a",
+      "title": "旅游度假-商品策略运营专家",
+      "url": "https://www.liepin.com/job/1985621231.shtml",
+      "reason": "岗位已关闭或下架",
+      "unavailable": true,
+      "excludedAt": "2026-12-11T12:44:24.395Z"
+    },
+    {
+      "id": "d141980605f9438511",
       "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
-      "url": "https://www.liepin.com/company-jobs/13657489/",
+      "url": "https://campus.liepin.com/",
+      "reason": "招聘平台首页"
+    },
+    {
+      "id": "2ce6ba8627ead1d61e",
+      "title": "【招聘信息_人才网招聘信息】-猎聘",
+      "url": "https://m.liepin.com/zhaopin/",
       "reason": "搜索结果或岗位汇总页"
+    },
+    {
+      "id": "33faf3cbf7a41bd35c",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://www.liepin.com/",
+      "reason": "招聘平台首页"
+    },
+    {
+      "id": "1820a6956a18b173f9",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://www.liepin.com/company/12345077/",
+      "reason": "招聘活动、资讯或汇总页"
     }
   ],
   "searchPreferences": {
-    "role": "产品运营",
+    "role": "产品运营、数据、分析、策略、交付、商业、FDE",
     "sourceMode": "standard",
     "region": "全部",
-    "city": "",
+    "city": "杭州、上海、深圳、香港",
     "category": "全部",
     "exclude": "",
     "employment": "全职",
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-11-30T04:59:49.225Z",
+  "searchUpdatedAt": "2026-12-11T12:44:24.395Z",
   "warnings": [],
   "stats": {
-    "discovered": 1,
-    "detailAttempts": 0,
-    "detailSuccess": 0,
-    "pending": 1,
-    "excluded": 1,
-    "activePool": 1,
-    "historyRetained": 1,
+    "discovered": 10,
+    "detailAttempts": 6,
+    "detailSuccess": 2,
+    "pending": 4,
+    "excluded": 5,
+    "activePool": 2,
+    "historyRetained": 0,
     "historyRechecked": 1,
-    "historyArchived": 0,
+    "historyArchived": 1,
     "duplicatesRemoved": 0,
-    "companies": 1
+    "companies": 2
   },
   "notice": "详情字段取自公开招聘页或 JobPosting 元数据，每个已提取要求附有来源证据；仍需在投递前核实在招状态、工作许可和所有门槛。未提取到的信息不会推测。"
 }
