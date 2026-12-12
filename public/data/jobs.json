@@ -25,18 +25,18 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 63,
-      "successes": 27,
-      "consecutiveFailures": 2,
+      "attempts": 68,
+      "successes": 29,
+      "consecutiveFailures": 0,
       "failures": {
-        "fields": 17,
+        "fields": 19,
         "network": 18,
-        "robots": 1
+        "robots": 2
       },
-      "lastAttemptAt": "2026-12-11T12:44:24.395Z",
+      "lastAttemptAt": "2026-12-12T12:54:15.232Z",
       "lastFailureKind": "fields",
       "cooldownUntil": null,
-      "lastSuccessAt": "2026-12-11T12:44:24.395Z"
+      "lastSuccessAt": "2026-12-12T12:54:15.232Z"
     },
     "apple": {
       "name": "苹果招聘",
@@ -172,8 +172,8 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-11",
-    "requests": 21,
+    "day": "2026-12-12",
+    "requests": 20,
     "limit": 24
   },
   "coverage": {
@@ -182,22 +182,11 @@
     "regions": 2,
     "pagesLimit": 2,
     "plannedFirstPages": 14,
-    "requestsThisRun": 21,
-    "dailyRemaining": 3,
+    "requestsThisRun": 20,
+    "dailyRemaining": 4,
     "partial": false,
-    "paginationRequests": 7,
+    "paginationRequests": 6,
     "queryLog": [
-      {
-        "role": "交付",
-        "region": "内地",
-        "page": 1,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 18,
-        "unseenResults": 18,
-        "newLinks": 5
-      },
       {
         "role": "交付",
         "region": "香港",
@@ -205,8 +194,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 17,
-        "unseenResults": 17,
+        "results": 16,
+        "unseenResults": 16,
         "newLinks": 0
       },
       {
@@ -218,7 +207,7 @@
         ],
         "results": 13,
         "unseenResults": 13,
-        "newLinks": 0
+        "newLinks": 4
       },
       {
         "role": "商业",
@@ -238,9 +227,9 @@
         "sources": [
           "猎聘"
         ],
-        "results": 18,
-        "unseenResults": 18,
-        "newLinks": 1
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 2
       },
       {
         "role": "FDE",
@@ -249,8 +238,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 16,
-        "unseenResults": 16,
+        "results": 12,
+        "unseenResults": 12,
         "newLinks": 0
       },
       {
@@ -337,47 +326,14 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
-        "newLinks": 0
-      },
-      {
-        "role": "商业",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
         "results": 20,
         "unseenResults": 20,
-        "newLinks": 1
-      },
-      {
-        "role": "商业",
-        "region": "香港",
-        "page": 2,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 12,
-        "unseenResults": 12,
         "newLinks": 0
       },
       {
-        "role": "数据",
-        "region": "香港",
-        "page": 2,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 16,
-        "unseenResults": 16,
-        "newLinks": 0
-      },
-      {
-        "role": "分析",
+        "role": "交付",
         "region": "内地",
-        "page": 2,
+        "page": 1,
         "sources": [
           "猎聘"
         ],
@@ -392,8 +348,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 20,
-        "unseenResults": 20,
+        "results": 18,
+        "unseenResults": 18,
         "newLinks": 0
       },
       {
@@ -403,8 +359,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 14,
+        "unseenResults": 14,
         "newLinks": 0
       },
       {
@@ -414,17 +370,154 @@
         "sources": [
           "猎聘"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 14,
+        "unseenResults": 14,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "香港",
+        "page": 2,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 13,
+        "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-11T12:44:24.395Z",
+  "updatedAt": "2026-12-12T12:54:15.232Z",
   "mode": "enriched",
   "jobs": [
+    {
+      "id": "ce4eabf8addbed6b3b",
+      "url": "https://www.liepin.com/job/1986710373.shtml",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "region": "内地",
+      "discoveredAt": "2026-12-12T12:54:15.232Z",
+      "searchGroup": "商业",
+      "demo": false,
+      "title": "资深法务顾问（游戏法务BP）-上海/杭州",
+      "company": "网易集团",
+      "countries": [
+        "CN"
+      ],
+      "city": "杭州-滨江区",
+      "degree": "硕士",
+      "skills": [
+        "逻辑思维",
+        "沟通表达",
+        "抗压能力",
+        "英语"
+      ],
+      "experience": 3,
+      "salaryMin": 20000,
+      "salaryMax": 40000,
+      "currency": "CNY",
+      "salaryPeriod": "月",
+      "postedAt": "2026-11-26T16:32:32+08:00",
+      "description": "岗位职责\n1.中、英文合同及相关法律文件的拟定及审核；\n2.为公司重大项目及产品合规性设置提供专业的法律意见及解决方案，并协助业务进行重大项目谈判；\n3.对侵犯公司合法权益的行为进行维权；\n4.为公司业务提供日常法律咨询，防范和控制法律风险；\n5.办理公司相关资质、证书及政府相关审批手续；\n6.结合公司业务需求，就相关法律问题进行研究并提供解决方案。\n\n任职要求\n1.全日制统招硕士及以上法学专业学历（特别优秀者可放宽至本科学历），5年以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；\n6.有英美教育背景或者日语能作为工作语言优先；\n7.有网络游戏、人工智能、或者具备搭建法律工作AI应用体系经验等相关法律工作经验者优先。",
+      "category": "待核实",
+      "fieldEvidence": {
+        "title": {
+          "method": "schema.org/JobPosting",
+          "field": "title",
+          "quote": "资深法务顾问（游戏法务BP）-上海/杭州"
+        },
+        "company": {
+          "method": "schema.org/JobPosting",
+          "field": "hiringOrganization.name",
+          "quote": "网易集团"
+        },
+        "countries": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address.addressCountry",
+          "quote": "[\"CN\"]"
+        },
+        "city": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address",
+          "quote": "杭州-滨江区"
+        },
+        "degree": {
+          "method": "schema.org/JobPosting",
+          "field": "educationRequirements",
+          "quote": "统招本科"
+        },
+        "skills": {
+          "method": "requirements-text",
+          "quote": "以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心；base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃；将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；；理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行"
+        },
+        "experience": {
+          "method": "schema.org/JobPosting",
+          "field": "experienceRequirements",
+          "quote": "3"
+        },
+        "salaryMin": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "20000"
+        },
+        "salaryMax": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "40000"
+        },
+        "currency": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "CNY"
+        },
+        "salaryPeriod": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "月"
+        },
+        "postedAt": {
+          "method": "schema.org/JobPosting",
+          "field": "datePosted",
+          "quote": "2026-11-26T16:32:32+08:00"
+        }
+      },
+      "detailFetchedAt": "2026-12-12T12:54:45.972Z",
+      "verification": "structured-detail",
+      "status": "open-unconfirmed",
+      "assessable": true,
+      "missingFields": [
+        "deadline"
+      ],
+      "detailMethod": "structured",
+      "firstSeenAt": "2026-12-11T12:44:24.395Z",
+      "lastSeenAt": "2026-12-12T12:54:15.232Z",
+      "retained": false
+    },
     {
       "id": "1815065d562c448ccd",
       "url": "https://www.liepin.com/a/82712423.shtml",
@@ -514,7 +607,7 @@
           "quote": "2026-12-03T11:01:39+08:00"
         }
       },
-      "detailFetchedAt": "2026-12-11T12:44:58.601Z",
+      "detailFetchedAt": "2026-12-12T12:54:47.482Z",
       "verification": "structured-detail",
       "status": "open-unconfirmed",
       "assessable": true,
@@ -524,111 +617,9 @@
       "detailMethod": "structured",
       "firstSeenAt": "2026-12-11T12:44:24.395Z",
       "lastSeenAt": "2026-12-11T12:44:24.395Z",
-      "retained": false
-    },
-    {
-      "id": "ce4eabf8addbed6b3b",
-      "url": "https://www.liepin.com/job/1986710373.shtml",
-      "source": "www.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "region": "内地",
-      "discoveredAt": "2026-12-11T12:44:24.395Z",
-      "searchGroup": "交付",
-      "demo": false,
-      "title": "资深法务顾问（游戏法务BP）-上海/杭州",
-      "company": "网易集团",
-      "countries": [
-        "CN"
-      ],
-      "city": "杭州-滨江区",
-      "degree": "硕士",
-      "skills": [
-        "逻辑思维",
-        "沟通表达",
-        "抗压能力",
-        "英语"
-      ],
-      "experience": 3,
-      "salaryMin": 20000,
-      "salaryMax": 40000,
-      "currency": "CNY",
-      "salaryPeriod": "月",
-      "postedAt": "2026-11-26T16:32:32+08:00",
-      "description": "岗位职责\n1.中、英文合同及相关法律文件的拟定及审核；\n2.为公司重大项目及产品合规性设置提供专业的法律意见及解决方案，并协助业务进行重大项目谈判；\n3.对侵犯公司合法权益的行为进行维权；\n4.为公司业务提供日常法律咨询，防范和控制法律风险；\n5.办理公司相关资质、证书及政府相关审批手续；\n6.结合公司业务需求，就相关法律问题进行研究并提供解决方案。\n\n任职要求\n1.全日制统招硕士及以上法学专业学历（特别优秀者可放宽至本科学历），5年以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；\n6.有英美教育背景或者日语能作为工作语言优先；\n7.有网络游戏、人工智能、或者具备搭建法律工作AI应用体系经验等相关法律工作经验者优先。",
-      "category": "待核实",
-      "fieldEvidence": {
-        "title": {
-          "method": "schema.org/JobPosting",
-          "field": "title",
-          "quote": "资深法务顾问（游戏法务BP）-上海/杭州"
-        },
-        "company": {
-          "method": "schema.org/JobPosting",
-          "field": "hiringOrganization.name",
-          "quote": "网易集团"
-        },
-        "countries": {
-          "method": "schema.org/JobPosting",
-          "field": "jobLocation.address.addressCountry",
-          "quote": "[\"CN\"]"
-        },
-        "city": {
-          "method": "schema.org/JobPosting",
-          "field": "jobLocation.address",
-          "quote": "杭州-滨江区"
-        },
-        "degree": {
-          "method": "schema.org/JobPosting",
-          "field": "educationRequirements",
-          "quote": "统招本科"
-        },
-        "skills": {
-          "method": "requirements-text",
-          "quote": "以上法律工作经验； base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心；base地杭州、上海均可\n2.具备扎实的法学理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃；将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行业法律工作有浓厚兴趣；\n5.熟悉电脑、日常办公软件及互联网操作，具备应用AI辅助合规工作提效的经验及能力；；理论功底、较强的逻辑思维能力、良好的沟通表达及组织协调能力；\n3.具有较强的法律英语能力，听说读写无障碍，能将英语作为工作语言；\n4.诚实、正直、有责任心、对工作积极主动；吃苦耐劳；执行和抗压能力强； 对网络游戏行"
-        },
-        "experience": {
-          "method": "schema.org/JobPosting",
-          "field": "experienceRequirements",
-          "quote": "3"
-        },
-        "salaryMin": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "20000"
-        },
-        "salaryMax": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "40000"
-        },
-        "currency": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "CNY"
-        },
-        "salaryPeriod": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "月"
-        },
-        "postedAt": {
-          "method": "schema.org/JobPosting",
-          "field": "datePosted",
-          "quote": "2026-11-26T16:32:32+08:00"
-        }
-      },
-      "detailFetchedAt": "2026-12-11T12:44:57.141Z",
-      "verification": "structured-detail",
-      "status": "open-unconfirmed",
-      "assessable": true,
-      "missingFields": [
-        "deadline"
-      ],
-      "detailMethod": "structured",
-      "firstSeenAt": "2026-12-11T12:44:24.395Z",
-      "lastSeenAt": "2026-12-11T12:44:24.395Z",
-      "retained": false
+      "retained": true,
+      "retentionReason": "历史岗位已重新读取公告",
+      "recheckPending": false
     }
   ],
   "leads": [
@@ -637,38 +628,38 @@
       "title": "【千舟资本招聘】-猎聘",
       "company": null,
       "region": "内地",
-      "searchGroup": "交付",
+      "searchGroup": "商业",
       "category": "待核实",
       "city": null,
       "skills": [],
-      "description": "千舟集团成立并扎根于上海，旗下主要有千舟置业、千舟企服和千舟资本等品牌，主要业务分为自持物业租赁、综合设施管理及投资咨询三大业务板块，提供包括房地产开发、房地产评估、企业服务、物业维修改造、及资产评估、收…",
+      "description": "君晓思源——BD事业部VP/ED/MD-（上海前滩） 25-40k·13薪 · 君晓思源商务咨询(上海)有限公司 · 千舟集团成立并扎根于上海，旗下主要有千舟置业、千舟企服和千舟资本等品牌，主要业务分为自…",
       "source": "m.liepin.com",
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://m.liepin.com/company/21405447/",
-      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "discoveredAt": "2026-12-12T12:54:15.232Z",
       "verification": "search-result",
       "demo": false,
       "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
       "extractionNotes": {
         "title": "千舟资本",
         "headings": [
-          "图像算法\n\n40-60k",
-          "Business Development Manager\n\n20-28k",
+          "暖通主管（写字楼物业）\n\n11-15k·13薪",
+          "客服高级专业主管（写字楼物业）\n\n11-15k·13薪",
           "地址或联系信息",
           "公司地址",
-          "图像算法\n\n40-60k",
+          "暖通主管（写字楼物业）\n\n11-15k·13薪",
+          "客服高级专业主管（写字楼物业）\n\n11-15k·13薪",
+          "高端住宅物业项目经理\n\n18-25k·15薪",
           "Business Development Manager\n\n20-28k",
-          "战略客户总监（总监、副总监、高级经理）\n\n50-80k·14薪",
+          "HRBP\n\n10-15k·13薪",
           "酒店工程顾问\n\n10-20k",
-          "Officer\n\n9-10k",
-          "BD Manager\n\n20-28k",
-          "Automation Tool Developer (VBA)\n\n7-14k",
-          "fa实习生\n\n学生职位\n\n薪资面议"
+          "整合照护部总监\n\n25-30k·15薪",
+          "Officer\n\n9-10k"
         ],
         "pageKind": "insufficient-structured-fields"
       },
-      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+      "detailAttemptedAt": "2026-12-12T12:54:15.232Z"
     },
     {
       "id": "a161066e0aac53b7c8",
@@ -684,11 +675,11 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
-      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "discoveredAt": "2026-12-12T12:54:15.232Z",
       "verification": "search-result",
       "demo": false,
       "detailFailure": "来源 robots.txt 不允许自动读取此路径",
-      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+      "detailAttemptedAt": "2026-12-12T12:54:15.232Z"
     },
     {
       "id": "f81e420474e7d20f99",
@@ -704,7 +695,7 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://www.liepin.com/s/53d5d44d98e248e29e1505bf50956f3c/",
-      "discoveredAt": "2026-12-11T12:44:24.395Z",
+      "discoveredAt": "2026-12-12T12:54:15.232Z",
       "verification": "search-result",
       "demo": false,
       "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
@@ -713,7 +704,7 @@
         "headings": [],
         "pageKind": "insufficient-structured-fields"
       },
-      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+      "detailAttemptedAt": "2026-12-12T12:54:15.232Z"
     },
     {
       "id": "f948e106058cbea602",
@@ -741,7 +732,8 @@
         ],
         "pageKind": "insufficient-structured-fields"
       },
-      "detailAttemptedAt": "2026-12-11T12:44:24.395Z"
+      "detailAttemptedAt": "2026-12-11T12:44:24.395Z",
+      "retained": true
     }
   ],
   "excluded": [
@@ -758,6 +750,12 @@
       "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
       "url": "https://campus.liepin.com/",
       "reason": "招聘平台首页"
+    },
+    {
+      "id": "d92b97c166e8b6c797",
+      "title": "【招聘信息_人才网招聘信息】-猎聘",
+      "url": "https://www.liepin.com/zhaopin/",
+      "reason": "搜索结果或岗位汇总页"
     },
     {
       "id": "2ce6ba8627ead1d61e",
@@ -789,18 +787,18 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-11T12:44:24.395Z",
+  "searchUpdatedAt": "2026-12-12T12:54:15.232Z",
   "warnings": [],
   "stats": {
     "discovered": 10,
-    "detailAttempts": 6,
-    "detailSuccess": 2,
+    "detailAttempts": 4,
+    "detailSuccess": 1,
     "pending": 4,
-    "excluded": 5,
+    "excluded": 6,
     "activePool": 2,
-    "historyRetained": 0,
+    "historyRetained": 1,
     "historyRechecked": 1,
-    "historyArchived": 1,
+    "historyArchived": 0,
     "duplicatesRemoved": 0,
     "companies": 2
   },
