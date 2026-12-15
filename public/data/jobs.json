@@ -25,18 +25,18 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 75,
-      "successes": 29,
-      "consecutiveFailures": 7,
+      "attempts": 78,
+      "successes": 31,
+      "consecutiveFailures": 0,
       "failures": {
         "fields": 21,
         "network": 22,
-        "robots": 3
+        "robots": 4
       },
-      "lastAttemptAt": "2026-12-14T11:28:25.227Z",
-      "lastFailureKind": "network",
-      "cooldownUntil": "2026-12-14T11:58:25.227Z",
-      "lastSuccessAt": "2026-12-12T12:54:15.232Z"
+      "lastAttemptAt": "2026-12-15T17:32:17.667Z",
+      "lastFailureKind": "robots",
+      "cooldownUntil": null,
+      "lastSuccessAt": "2026-12-15T17:32:17.667Z"
     },
     "apple": {
       "name": "苹果招聘",
@@ -172,8 +172,8 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-14",
-    "requests": 20,
+    "day": "2026-12-16",
+    "requests": 22,
     "limit": 24
   },
   "coverage": {
@@ -182,33 +182,11 @@
     "regions": 2,
     "pagesLimit": 2,
     "plannedFirstPages": 14,
-    "requestsThisRun": 20,
-    "dailyRemaining": 4,
+    "requestsThisRun": 22,
+    "dailyRemaining": 2,
     "partial": false,
-    "paginationRequests": 6,
+    "paginationRequests": 8,
     "queryLog": [
-      {
-        "role": "商业",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 20,
-        "unseenResults": 20,
-        "newLinks": 0
-      },
-      {
-        "role": "FDE",
-        "region": "内地",
-        "page": 1,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 16,
-        "unseenResults": 16,
-        "newLinks": 2
-      },
       {
         "role": "FDE",
         "region": "香港",
@@ -229,7 +207,7 @@
         ],
         "results": 5,
         "unseenResults": 5,
-        "newLinks": 3
+        "newLinks": 4
       },
       {
         "role": "产品运营",
@@ -249,9 +227,9 @@
         "sources": [
           "猎聘"
         ],
-        "results": 15,
-        "unseenResults": 15,
-        "newLinks": 3
+        "results": 12,
+        "unseenResults": 12,
+        "newLinks": 4
       },
       {
         "role": "数据",
@@ -260,12 +238,34 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       },
       {
         "role": "分析",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 11,
+        "unseenResults": 11,
+        "newLinks": 1
+      },
+      {
+        "role": "分析",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
         "region": "内地",
         "page": 1,
         "sources": [
@@ -276,33 +276,22 @@
         "newLinks": 0
       },
       {
-        "role": "分析",
+        "role": "策略",
         "region": "香港",
         "page": 1,
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       },
       {
-        "role": "策略",
+        "role": "交付",
         "region": "内地",
         "page": 1,
         "sources": [
           "猎聘"
-        ],
-        "results": 9,
-        "unseenResults": 9,
-        "newLinks": 0
-      },
-      {
-        "role": "策略",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
         ],
         "results": 17,
         "unseenResults": 17,
@@ -310,24 +299,13 @@
       },
       {
         "role": "交付",
-        "region": "内地",
-        "page": 1,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 19,
-        "unseenResults": 19,
-        "newLinks": 1
-      },
-      {
-        "role": "交付",
         "region": "香港",
         "page": 1,
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 10,
+        "unseenResults": 10,
         "newLinks": 0
       },
       {
@@ -337,9 +315,64 @@
         "sources": [
           "猎聘"
         ],
-        "results": 10,
-        "unseenResults": 10,
-        "newLinks": 1
+        "results": 12,
+        "unseenResults": 12,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "FDE",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 17,
+        "unseenResults": 17,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "香港",
+        "page": 2,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
+      },
+      {
+        "role": "交付",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 14,
+        "unseenResults": 14,
+        "newLinks": 0
       },
       {
         "role": "商业",
@@ -353,7 +386,7 @@
         "newLinks": 0
       },
       {
-        "role": "数据",
+        "role": "商业",
         "region": "香港",
         "page": 2,
         "sources": [
@@ -364,14 +397,25 @@
         "newLinks": 0
       },
       {
+        "role": "数据",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 13,
+        "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
         "role": "分析",
         "region": "内地",
         "page": 2,
         "sources": [
           "猎聘"
         ],
-        "results": 19,
-        "unseenResults": 19,
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       },
       {
@@ -381,39 +425,118 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
-        "newLinks": 0
-      },
-      {
-        "role": "策略",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 20,
-        "unseenResults": 20,
-        "newLinks": 0
-      },
-      {
-        "role": "交付",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 20,
-        "unseenResults": 20,
+        "results": 17,
+        "unseenResults": 16,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-14T11:28:25.227Z",
+  "updatedAt": "2026-12-15T17:32:17.667Z",
   "mode": "enriched",
   "jobs": [
+    {
+      "id": "1815065d562c448ccd",
+      "url": "https://www.liepin.com/a/82712423.shtml",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "region": "内地",
+      "discoveredAt": "2026-12-15T17:32:17.667Z",
+      "searchGroup": "数据",
+      "demo": false,
+      "title": "集团院校招生总监",
+      "company": "某大连培训服务上市公司",
+      "countries": [
+        "CN"
+      ],
+      "city": "深圳",
+      "degree": "本科",
+      "skills": [
+        "英语"
+      ],
+      "experience": 3,
+      "salaryMin": 30000,
+      "salaryMax": 45000,
+      "currency": "CNY",
+      "salaryPeriod": "月",
+      "postedAt": "2026-12-03T11:01:39+08:00",
+      "description": "职责描述：\n一、战略规划与目标达成\n全面负责国内市场营销与招生，制定并执行年度招生方案，完成集团下达的招生任务。\n落实集团营销指导方案及补充政策，跟踪市场趋势，及时调整招生策略。\n二、团队建设与管理\n管理国内市场与招生团队，建立岗位考核制度，定期为部门、校区招生办及合作代理提供培训指导，提升团队专业能力。\n三、品牌宣传与渠道拓展\n策划实施招生宣传活动，提升品牌知名度；拓展并维护媒体、学校等合作渠道。\n四、数据评估与质量改进\n制定招生系统评估标准，组织校区学期自评与学年评估，提升招生与服务质量。\n收集分析招生数据，评估策略效果并动态优化招生方案。\n五、预算与资源协调\n制定国内招生预算，管控费用支出，确保资源合理使用。\n协调集团内外部资源，开拓维护招生渠道，推动校区招生规模持续增长。\n\n任职要求：\n1.统招本科及以上学历，5 年及以上国际教育行业相关工作经验（优先：有国际学校/院校背景；其次：教培行业）；\n2.熟悉国内教育市场与招生运作模式，掌握市场营销策划、品牌推广及渠道拓展方法。具备数据看板搭建与数据收集能力，能独立完成招生数据的深度分析并并优化策略；\n3.能具有敏锐的市场洞察力和应变能力，能及时调整招生策略，带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述",
+      "category": "待核实",
+      "fieldEvidence": {
+        "title": {
+          "method": "schema.org/JobPosting",
+          "field": "title",
+          "quote": "集团院校招生总监"
+        },
+        "company": {
+          "method": "schema.org/JobPosting",
+          "field": "hiringOrganization.name",
+          "quote": "某大连培训服务上市公司"
+        },
+        "countries": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address.addressCountry",
+          "quote": "[\"CN\"]"
+        },
+        "city": {
+          "method": "schema.org/JobPosting",
+          "field": "jobLocation.address",
+          "quote": "深圳"
+        },
+        "degree": {
+          "method": "schema.org/JobPosting",
+          "field": "educationRequirements",
+          "quote": "本科"
+        },
+        "skills": {
+          "method": "requirements-text",
+          "quote": "带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述"
+        },
+        "experience": {
+          "method": "schema.org/JobPosting",
+          "field": "experienceRequirements",
+          "quote": "3"
+        },
+        "salaryMin": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "30000"
+        },
+        "salaryMax": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "45000"
+        },
+        "currency": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "CNY"
+        },
+        "salaryPeriod": {
+          "method": "schema.org/JobPosting",
+          "field": "baseSalary",
+          "quote": "月"
+        },
+        "postedAt": {
+          "method": "schema.org/JobPosting",
+          "field": "datePosted",
+          "quote": "2026-12-03T11:01:39+08:00"
+        }
+      },
+      "detailFetchedAt": "2026-12-15T17:32:53.500Z",
+      "verification": "structured-detail",
+      "status": "open-unconfirmed",
+      "assessable": true,
+      "missingFields": [
+        "deadline"
+      ],
+      "detailMethod": "structured",
+      "firstSeenAt": "2026-12-11T12:44:24.395Z",
+      "lastSeenAt": "2026-12-15T17:32:17.667Z",
+      "retained": false
+    },
     {
       "id": "ce4eabf8addbed6b3b",
       "url": "https://www.liepin.com/job/1986710373.shtml",
@@ -421,7 +544,7 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "region": "内地",
-      "discoveredAt": "2026-12-12T12:54:15.232Z",
+      "discoveredAt": "2026-12-15T17:32:17.667Z",
       "searchGroup": "数据",
       "demo": false,
       "title": "资深法务顾问（游戏法务BP）-上海/杭州",
@@ -506,7 +629,7 @@
           "quote": "2026-11-26T16:32:32+08:00"
         }
       },
-      "detailFetchedAt": "2026-12-12T12:54:45.972Z",
+      "detailFetchedAt": "2026-12-15T17:32:53.045Z",
       "verification": "structured-detail",
       "status": "open-unconfirmed",
       "assessable": true,
@@ -515,118 +638,31 @@
       ],
       "detailMethod": "structured",
       "firstSeenAt": "2026-12-11T12:44:24.395Z",
-      "lastSeenAt": "2026-12-13T10:43:24.872Z",
-      "retained": true,
-      "cacheUsed": true,
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z",
-      "retentionReason": "来源访问超时",
-      "recheckPending": true
-    },
-    {
-      "id": "1815065d562c448ccd",
-      "url": "https://www.liepin.com/a/82712423.shtml",
-      "source": "www.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "region": "内地",
-      "discoveredAt": "2026-12-11T12:44:24.395Z",
-      "searchGroup": "交付",
-      "demo": false,
-      "title": "集团院校招生总监",
-      "company": "某大连培训服务上市公司",
-      "countries": [
-        "CN"
-      ],
-      "city": "深圳",
-      "degree": "本科",
-      "skills": [
-        "英语"
-      ],
-      "experience": 3,
-      "salaryMin": 30000,
-      "salaryMax": 45000,
-      "currency": "CNY",
-      "salaryPeriod": "月",
-      "postedAt": "2026-12-03T11:01:39+08:00",
-      "description": "职责描述：\n一、战略规划与目标达成\n全面负责国内市场营销与招生，制定并执行年度招生方案，完成集团下达的招生任务。\n落实集团营销指导方案及补充政策，跟踪市场趋势，及时调整招生策略。\n二、团队建设与管理\n管理国内市场与招生团队，建立岗位考核制度，定期为部门、校区招生办及合作代理提供培训指导，提升团队专业能力。\n三、品牌宣传与渠道拓展\n策划实施招生宣传活动，提升品牌知名度；拓展并维护媒体、学校等合作渠道。\n四、数据评估与质量改进\n制定招生系统评估标准，组织校区学期自评与学年评估，提升招生与服务质量。\n收集分析招生数据，评估策略效果并动态优化招生方案。\n五、预算与资源协调\n制定国内招生预算，管控费用支出，确保资源合理使用。\n协调集团内外部资源，开拓维护招生渠道，推动校区招生规模持续增长。\n\n任职要求：\n1.统招本科及以上学历，5 年及以上国际教育行业相关工作经验（优先：有国际学校/院校背景；其次：教培行业）；\n2.熟悉国内教育市场与招生运作模式，掌握市场营销策划、品牌推广及渠道拓展方法。具备数据看板搭建与数据收集能力，能独立完成招生数据的深度分析并并优化策略；\n3.能具有敏锐的市场洞察力和应变能力，能及时调整招生策略，带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述",
-      "category": "待核实",
-      "fieldEvidence": {
-        "title": {
-          "method": "schema.org/JobPosting",
-          "field": "title",
-          "quote": "集团院校招生总监"
-        },
-        "company": {
-          "method": "schema.org/JobPosting",
-          "field": "hiringOrganization.name",
-          "quote": "某大连培训服务上市公司"
-        },
-        "countries": {
-          "method": "schema.org/JobPosting",
-          "field": "jobLocation.address.addressCountry",
-          "quote": "[\"CN\"]"
-        },
-        "city": {
-          "method": "schema.org/JobPosting",
-          "field": "jobLocation.address",
-          "quote": "深圳"
-        },
-        "degree": {
-          "method": "schema.org/JobPosting",
-          "field": "educationRequirements",
-          "quote": "本科"
-        },
-        "skills": {
-          "method": "requirements-text",
-          "quote": "带领团队完成招生目标。\n4.沟通协调能力强，具备复杂问题的分析与解决能力；\n5.英语可进行简单交流（满足日常涉外沟通即可，不作硬性口语要求）；\n任职要求\n见职责描述"
-        },
-        "experience": {
-          "method": "schema.org/JobPosting",
-          "field": "experienceRequirements",
-          "quote": "3"
-        },
-        "salaryMin": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "30000"
-        },
-        "salaryMax": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "45000"
-        },
-        "currency": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "CNY"
-        },
-        "salaryPeriod": {
-          "method": "schema.org/JobPosting",
-          "field": "baseSalary",
-          "quote": "月"
-        },
-        "postedAt": {
-          "method": "schema.org/JobPosting",
-          "field": "datePosted",
-          "quote": "2026-12-03T11:01:39+08:00"
-        }
-      },
-      "detailFetchedAt": "2026-12-12T12:54:47.482Z",
-      "verification": "structured-detail",
-      "status": "open-unconfirmed",
-      "assessable": true,
-      "missingFields": [
-        "deadline"
-      ],
-      "detailMethod": "structured",
-      "firstSeenAt": "2026-12-11T12:44:24.395Z",
-      "lastSeenAt": "2026-12-11T12:44:24.395Z",
-      "retained": true,
-      "retentionReason": "本轮未检索到，保留最近已读取的详情",
-      "recheckPending": true
+      "lastSeenAt": "2026-12-15T17:32:17.667Z",
+      "retained": false
     }
   ],
   "leads": [
+    {
+      "id": "a161066e0aac53b7c8",
+      "title": "【上海 运营经理（游戏/区块链）招聘】-上海游幕网络科技有限公司上海招聘信息-猎聘",
+      "company": null,
+      "region": "内地",
+      "searchGroup": "产品运营",
+      "category": "待核实",
+      "city": null,
+      "skills": [],
+      "description": "猜你喜欢: 创新业务招聘 · 游戏运营（产品运营） · 运营经理（游戏/区块链） 20-40k · 上海-徐汇区 1-3年 本科 招1人 12月7日更新 · 聊一聊 · 收藏 · 微信分享扫码 ·…",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
+      "discoveredAt": "2026-12-15T17:32:17.667Z",
+      "verification": "search-result",
+      "demo": false,
+      "detailFailure": "来源 robots.txt 不允许自动读取此路径",
+      "detailAttemptedAt": "2026-12-15T17:32:17.667Z"
+    },
     {
       "id": "3ebddc577d01302a2f",
       "title": "【千舟资本招聘】-猎聘",
@@ -645,27 +681,8 @@
       "verification": "search-result",
       "demo": false,
       "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z"
-    },
-    {
-      "id": "a161066e0aac53b7c8",
-      "title": "【上海 运营经理（游戏/区块链）招聘】-上海游幕网络科技有限公司上海招聘信息-猎聘",
-      "company": null,
-      "region": "内地",
-      "searchGroup": "产品运营",
-      "category": "待核实",
-      "city": null,
-      "skills": [],
-      "description": "猜你喜欢: 创新业务招聘 · 游戏运营（产品运营） · 运营经理（游戏/区块链） 20-40k · 上海-徐汇区 1-3年 本科 招1人 12月7日更新 · 聊一聊 · 收藏 · 微信分享扫码 ·…",
-      "source": "www.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
-      "discoveredAt": "2026-12-14T11:28:25.227Z",
-      "verification": "search-result",
-      "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z"
+      "detailAttemptedAt": "2026-12-14T11:28:25.227Z",
+      "retained": true
     },
     {
       "id": "f81e420474e7d20f99",
@@ -685,7 +702,8 @@
       "verification": "search-result",
       "demo": false,
       "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z"
+      "detailAttemptedAt": "2026-12-14T11:28:25.227Z",
+      "retained": true
     },
     {
       "id": "f948e106058cbea602",
@@ -727,12 +745,6 @@
       "excludedAt": "2026-12-11T12:44:24.395Z"
     },
     {
-      "id": "e25cdd891b5030bd04",
-      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
-      "url": "https://m.liepin.com/",
-      "reason": "招聘平台首页"
-    },
-    {
       "id": "d141980605f9438511",
       "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
       "url": "https://campus.liepin.com/",
@@ -757,10 +769,16 @@
       "reason": "搜索结果或岗位汇总页"
     },
     {
-      "id": "d92b97c166e8b6c797",
-      "title": "【招聘信息_人才网招聘信息】-猎聘",
-      "url": "https://www.liepin.com/zhaopin/",
+      "id": "be9a0d7778afd24235",
+      "title": "【深圳系统整合工程师招聘网_2026年深圳系统整合工程师招聘信息】-深圳猎聘",
+      "url": "https://www.liepin.com/city-sz/zpxitongzhenghegongchengshi/",
       "reason": "搜索结果或岗位汇总页"
+    },
+    {
+      "id": "e25cdd891b5030bd04",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://m.liepin.com/",
+      "reason": "招聘平台首页"
     }
   ],
   "searchPreferences": {
@@ -774,16 +792,16 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-14T11:28:25.227Z",
+  "searchUpdatedAt": "2026-12-15T17:32:17.667Z",
   "warnings": [],
   "stats": {
-    "discovered": 11,
-    "detailAttempts": 4,
-    "detailSuccess": 0,
+    "discovered": 10,
+    "detailAttempts": 3,
+    "detailSuccess": 2,
     "pending": 4,
     "excluded": 7,
     "activePool": 2,
-    "historyRetained": 2,
+    "historyRetained": 0,
     "historyRechecked": 0,
     "historyArchived": 0,
     "duplicatesRemoved": 0,
