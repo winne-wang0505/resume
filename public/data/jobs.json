@@ -25,18 +25,18 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 87,
-      "successes": 35,
-      "consecutiveFailures": 1,
+      "attempts": 90,
+      "successes": 37,
+      "consecutiveFailures": 0,
       "failures": {
         "fields": 21,
         "network": 22,
-        "robots": 9
+        "robots": 10
       },
-      "lastAttemptAt": "2026-12-20T02:46:14.650Z",
+      "lastAttemptAt": "2026-12-21T03:00:57.045Z",
       "lastFailureKind": "robots",
       "cooldownUntil": null,
-      "lastSuccessAt": "2026-12-19T03:00:19.043Z"
+      "lastSuccessAt": "2026-12-21T03:00:57.045Z"
     },
     "apple": {
       "name": "苹果招聘",
@@ -161,19 +161,19 @@
     },
     "offertoday": {
       "name": "OfferToday",
-      "attempts": 8,
+      "attempts": 9,
       "successes": 0,
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "failures": {
-        "fields": 8
+        "fields": 9
       },
-      "lastAttemptAt": "2026-12-20T02:46:14.650Z",
+      "lastAttemptAt": "2026-12-21T03:00:57.045Z",
       "lastFailureKind": "fields"
     }
   },
   "searchUsage": {
-    "day": "2026-12-20",
-    "requests": 21,
+    "day": "2026-12-21",
+    "requests": 20,
     "limit": 24
   },
   "coverage": {
@@ -182,22 +182,11 @@
     "regions": 2,
     "pagesLimit": 2,
     "plannedFirstPages": 14,
-    "requestsThisRun": 21,
-    "dailyRemaining": 3,
+    "requestsThisRun": 20,
+    "dailyRemaining": 4,
     "partial": false,
-    "paginationRequests": 7,
+    "paginationRequests": 6,
     "queryLog": [
-      {
-        "role": "数据",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 20,
-        "unseenResults": 20,
-        "newLinks": 1
-      },
       {
         "role": "分析",
         "region": "内地",
@@ -216,9 +205,9 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 19,
-        "unseenResults": 19,
-        "newLinks": 0
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 1
       },
       {
         "role": "策略",
@@ -227,9 +216,9 @@
         "sources": [
           "猎聘"
         ],
-        "results": 12,
-        "unseenResults": 12,
-        "newLinks": 0
+        "results": 11,
+        "unseenResults": 11,
+        "newLinks": 2
       },
       {
         "role": "策略",
@@ -238,8 +227,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 17,
-        "unseenResults": 17,
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       },
       {
@@ -260,8 +249,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 16,
-        "unseenResults": 16,
+        "results": 14,
+        "unseenResults": 14,
         "newLinks": 0
       },
       {
@@ -271,8 +260,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 15,
-        "unseenResults": 15,
+        "results": 14,
+        "unseenResults": 14,
         "newLinks": 0
       },
       {
@@ -282,8 +271,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 20,
-        "unseenResults": 20,
+        "results": 12,
+        "unseenResults": 12,
         "newLinks": 0
       },
       {
@@ -304,8 +293,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 8,
-        "unseenResults": 8,
+        "results": 9,
+        "unseenResults": 9,
         "newLinks": 0
       },
       {
@@ -315,9 +304,9 @@
         "sources": [
           "猎聘"
         ],
-        "results": 8,
-        "unseenResults": 8,
-        "newLinks": 5
+        "results": 7,
+        "unseenResults": 7,
+        "newLinks": 3
       },
       {
         "role": "产品运营",
@@ -339,7 +328,29 @@
         ],
         "results": 8,
         "unseenResults": 8,
-        "newLinks": 1
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
       },
       {
         "role": "策略",
@@ -348,9 +359,9 @@
         "sources": [
           "猎聘"
         ],
-        "results": 11,
-        "unseenResults": 11,
-        "newLinks": 1
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
       },
       {
         "role": "策略",
@@ -359,8 +370,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 20,
-        "unseenResults": 20,
+        "results": 17,
+        "unseenResults": 17,
         "newLinks": 0
       },
       {
@@ -370,8 +381,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 14,
-        "unseenResults": 14,
+        "results": 20,
+        "unseenResults": 20,
         "newLinks": 0
       },
       {
@@ -381,8 +392,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 15,
-        "unseenResults": 15,
+        "results": 13,
+        "unseenResults": 13,
         "newLinks": 1
       },
       {
@@ -392,37 +403,15 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 13,
-        "unseenResults": 12,
-        "newLinks": 0
-      },
-      {
-        "role": "分析",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 20,
-        "unseenResults": 20,
-        "newLinks": 0
-      },
-      {
-        "role": "分析",
-        "region": "香港",
-        "page": 2,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 18,
-        "unseenResults": 16,
+        "results": 14,
+        "unseenResults": 14,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-20T02:46:14.650Z",
+  "updatedAt": "2026-12-21T03:00:57.045Z",
   "mode": "enriched",
   "jobs": [
     {
@@ -517,7 +506,7 @@
           "quote": "2026-12-16T11:41:20+08:00"
         }
       },
-      "detailFetchedAt": "2026-12-19T03:00:51.825Z",
+      "detailFetchedAt": "2026-12-21T03:01:36.997Z",
       "verification": "structured-detail",
       "status": "open-unconfirmed",
       "assessable": true,
@@ -528,7 +517,7 @@
       "firstSeenAt": "2026-12-11T12:44:24.395Z",
       "lastSeenAt": "2026-12-19T03:00:19.043Z",
       "retained": true,
-      "retentionReason": "本轮未检索到，保留最近已读取的详情",
+      "retentionReason": "历史岗位已重新读取公告",
       "recheckPending": false
     },
     {
@@ -620,7 +609,7 @@
           "quote": "2026-12-03T11:01:39+08:00"
         }
       },
-      "detailFetchedAt": "2026-12-19T03:00:58.501Z",
+      "detailFetchedAt": "2026-12-21T03:01:37.380Z",
       "verification": "structured-detail",
       "status": "open-unconfirmed",
       "assessable": true,
@@ -631,7 +620,7 @@
       "firstSeenAt": "2026-12-11T12:44:24.395Z",
       "lastSeenAt": "2026-12-17T03:51:30.189Z",
       "retained": true,
-      "retentionReason": "本轮未检索到，保留最近已读取的详情",
+      "retentionReason": "历史岗位已重新读取公告",
       "recheckPending": false
     }
   ],
@@ -641,16 +630,16 @@
       "title": "Operations Lead Job in Sheung Wan recruitment-Offertoday",
       "company": null,
       "region": "香港",
-      "searchGroup": "数据",
+      "searchGroup": "分析",
       "category": "待核实",
       "city": null,
       "skills": [],
-      "description": "OfferToday 是一款專為香港本地用戶打造的搵工 App，主打 「AI 智能配對 + 即時對話 + 一鍵應徵」，幫你搵工又快又準！",
+      "description": "Data-literate comfortable reading usage/consumption dashboards and turning them…",
       "source": "offertoday.com",
       "sourceLabel": "OfferToday",
       "sourceType": "招聘平台",
       "url": "https://offertoday.com/en/job/hz0_XJxbOrYdoWwCk15Sig==",
-      "discoveredAt": "2026-12-20T02:46:14.650Z",
+      "discoveredAt": "2026-12-21T03:00:57.045Z",
       "verification": "search-result",
       "demo": false,
       "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
@@ -661,7 +650,7 @@
         ],
         "pageKind": "insufficient-structured-fields"
       },
-      "detailAttemptedAt": "2026-12-20T02:46:14.650Z"
+      "detailAttemptedAt": "2026-12-21T03:00:57.045Z"
     },
     {
       "id": "a161066e0aac53b7c8",
@@ -677,11 +666,11 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
-      "discoveredAt": "2026-12-20T02:46:14.650Z",
+      "discoveredAt": "2026-12-21T03:00:57.045Z",
       "verification": "search-result",
       "demo": false,
       "detailFailure": "来源 robots.txt 不允许自动读取此路径",
-      "detailAttemptedAt": "2026-12-20T02:46:14.650Z"
+      "detailAttemptedAt": "2026-12-21T03:00:57.045Z"
     },
     {
       "id": "3ebddc577d01302a2f",
@@ -775,16 +764,16 @@
       "reason": "搜索结果或岗位汇总页"
     },
     {
-      "id": "d92b97c166e8b6c797",
-      "title": "【招聘信息_人才网招聘信息】-猎聘",
-      "url": "https://www.liepin.com/zhaopin/",
-      "reason": "搜索结果或岗位汇总页"
-    },
-    {
       "id": "33faf3cbf7a41bd35c",
       "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
       "url": "https://www.liepin.com/",
       "reason": "招聘平台首页"
+    },
+    {
+      "id": "be9a0d7778afd24235",
+      "title": "【深圳系统整合工程师招聘网_2026年深圳系统整合工程师招聘信息】-深圳猎聘",
+      "url": "https://www.liepin.com/city-sz/zpxitongzhenghegongchengshi/",
+      "reason": "搜索结果或岗位汇总页"
     },
     {
       "id": "6a7438bc492b0084db",
@@ -797,18 +786,6 @@
       "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
       "url": "https://www.liepin.com/company/12345077/",
       "reason": "招聘活动、资讯或汇总页"
-    },
-    {
-      "id": "be9a0d7778afd24235",
-      "title": "【深圳系统整合工程师招聘网_2026年深圳系统整合工程师招聘信息】-深圳猎聘",
-      "url": "https://www.liepin.com/city-sz/zpxitongzhenghegongchengshi/",
-      "reason": "搜索结果或岗位汇总页"
-    },
-    {
-      "id": "067ca813e1a91b5878",
-      "title": "【烟台服务统筹经理招聘网_2027年烟台服务统筹经理招聘信息】-烟台猎聘",
-      "url": "https://www.liepin.com/city-yantai/zpfwtcjlg1m1/",
-      "reason": "搜索结果或岗位汇总页"
     },
     {
       "id": "ff41b9ccb690bf8591",
@@ -828,17 +805,17 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-20T02:46:14.650Z",
+  "searchUpdatedAt": "2026-12-21T03:00:57.045Z",
   "warnings": [],
   "stats": {
-    "discovered": 12,
+    "discovered": 10,
     "detailAttempts": 2,
     "detailSuccess": 0,
     "pending": 5,
-    "excluded": 10,
+    "excluded": 8,
     "activePool": 2,
     "historyRetained": 2,
-    "historyRechecked": 0,
+    "historyRechecked": 2,
     "historyArchived": 0,
     "duplicatesRemoved": 0,
     "companies": 2
