@@ -172,7 +172,7 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "requests": 7,
     "limit": 24
   },
@@ -188,25 +188,14 @@
     "paginationRequests": 0,
     "queryLog": [
       {
-        "role": "策略",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 14,
-        "unseenResults": 14,
-        "newLinks": 0
-      },
-      {
         "role": "交付",
         "region": "香港",
         "page": 1,
         "sources": [
           "OfferToday"
         ],
-        "results": 10,
-        "unseenResults": 10,
+        "results": 11,
+        "unseenResults": 11,
         "newLinks": 0
       },
       {
@@ -249,8 +238,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 12,
-        "unseenResults": 12,
+        "results": 11,
+        "unseenResults": 11,
         "newLinks": 0
       },
       {
@@ -260,15 +249,26 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 18,
-        "unseenResults": 18,
+        "results": 17,
+        "unseenResults": 17,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 15,
+        "unseenResults": 15,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-24T04:01:10.528Z",
+  "updatedAt": "2026-12-25T03:48:14.441Z",
   "mode": "enriched",
   "jobs": [
     {
@@ -617,7 +617,7 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-24T04:01:10.528Z",
+  "searchUpdatedAt": "2026-12-25T03:48:14.441Z",
   "warnings": [],
   "stats": {
     "discovered": 0,
