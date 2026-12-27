@@ -25,17 +25,17 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 97,
+      "attempts": 100,
       "successes": 37,
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 10,
       "failures": {
-        "fields": 21,
+        "fields": 23,
         "network": 28,
-        "robots": 11
+        "robots": 12
       },
-      "lastAttemptAt": "2026-12-26T03:45:59.011Z",
-      "lastFailureKind": "network",
-      "cooldownUntil": "2026-12-26T04:15:59.011Z",
+      "lastAttemptAt": "2026-12-27T03:19:40.678Z",
+      "lastFailureKind": "fields",
+      "cooldownUntil": "2026-12-29T03:19:40.678Z",
       "lastSuccessAt": "2026-12-21T03:00:57.045Z"
     },
     "apple": {
@@ -172,8 +172,8 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-26",
-    "requests": 19,
+    "day": "2026-12-27",
+    "requests": 18,
     "limit": 24
   },
   "coverage": {
@@ -182,22 +182,11 @@
     "regions": 2,
     "pagesLimit": 2,
     "plannedFirstPages": 14,
-    "requestsThisRun": 19,
-    "dailyRemaining": 5,
+    "requestsThisRun": 18,
+    "dailyRemaining": 6,
     "partial": false,
-    "paginationRequests": 5,
+    "paginationRequests": 4,
     "queryLog": [
-      {
-        "role": "交付",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 15,
-        "unseenResults": 15,
-        "newLinks": 0
-      },
       {
         "role": "商业",
         "region": "内地",
@@ -205,8 +194,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 11,
-        "unseenResults": 11,
+        "results": 12,
+        "unseenResults": 12,
         "newLinks": 3
       },
       {
@@ -216,8 +205,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 11,
-        "unseenResults": 11,
+        "results": 12,
+        "unseenResults": 12,
         "newLinks": 0
       },
       {
@@ -238,8 +227,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 10,
-        "unseenResults": 10,
+        "results": 11,
+        "unseenResults": 11,
         "newLinks": 0
       },
       {
@@ -271,8 +260,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 9,
-        "unseenResults": 9,
+        "results": 6,
+        "unseenResults": 6,
         "newLinks": 0
       },
       {
@@ -282,8 +271,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 8,
-        "unseenResults": 8,
+        "results": 10,
+        "unseenResults": 10,
         "newLinks": 0
       },
       {
@@ -304,8 +293,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 15,
-        "unseenResults": 15,
+        "results": 14,
+        "unseenResults": 14,
         "newLinks": 0
       },
       {
@@ -315,8 +304,8 @@
         "sources": [
           "猎聘"
         ],
-        "results": 14,
-        "unseenResults": 14,
+        "results": 17,
+        "unseenResults": 17,
         "newLinks": 1
       },
       {
@@ -326,8 +315,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 16,
-        "unseenResults": 16,
+        "results": 18,
+        "unseenResults": 18,
         "newLinks": 0
       },
       {
@@ -337,23 +326,23 @@
         "sources": [
           "猎聘"
         ],
-        "results": 14,
-        "unseenResults": 14,
-        "newLinks": 0
-      },
-      {
-        "role": "策略",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 14,
-        "unseenResults": 14,
+        "results": 18,
+        "unseenResults": 18,
         "newLinks": 0
       },
       {
         "role": "交付",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 12,
+        "unseenResults": 12,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
         "region": "内地",
         "page": 2,
         "sources": [
@@ -364,14 +353,25 @@
         "newLinks": 0
       },
       {
+        "role": "策略",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 6,
+        "unseenResults": 6,
+        "newLinks": 0
+      },
+      {
         "role": "商业",
         "region": "内地",
         "page": 2,
         "sources": [
           "猎聘"
         ],
-        "results": 20,
-        "unseenResults": 19,
+        "results": 10,
+        "unseenResults": 10,
         "newLinks": 0
       },
       {
@@ -381,26 +381,15 @@
         "sources": [
           "猎聘"
         ],
-        "results": 18,
-        "unseenResults": 18,
+        "results": 19,
+        "unseenResults": 19,
         "newLinks": 1
-      },
-      {
-        "role": "分析",
-        "region": "内地",
-        "page": 2,
-        "sources": [
-          "猎聘"
-        ],
-        "results": 20,
-        "unseenResults": 20,
-        "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-26T03:45:59.011Z",
+  "updatedAt": "2026-12-27T03:19:40.678Z",
   "mode": "enriched",
   "jobs": [
     {
@@ -630,11 +619,29 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://m.liepin.com/company/12465295/",
-      "discoveredAt": "2026-12-26T03:45:59.011Z",
+      "discoveredAt": "2026-12-27T03:19:40.678Z",
       "verification": "search-result",
       "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-26T03:45:59.011Z"
+      "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
+      "extractionNotes": {
+        "title": "南京大数据集团有限公司",
+        "headings": [
+          "嵌入式软件开发工程师（服务器电源方向）\n\n20-45k",
+          "物流大客户销售（需有冷链经验）\n\n8-12k",
+          "地址或联系信息",
+          "公司地址",
+          "嵌入式软件开发工程师（服务器电源方向）\n\n20-45k",
+          "物流大客户销售（需有冷链经验）\n\n8-12k",
+          "短视频内容负责人\n\n20-35k·14薪",
+          "童装品牌招商\n\n18-25k·14薪",
+          "线上供应链专家\n\n15-25k·14薪",
+          "大客户销售经理（广告业务）\n\n20-30k·13薪",
+          "本地生活平台运营\n\n15-20k·14薪",
+          "本地生活商务BD\n\n15-20k·14薪"
+        ],
+        "pageKind": "insufficient-structured-fields"
+      },
+      "detailAttemptedAt": "2026-12-27T03:19:40.678Z"
     },
     {
       "id": "a161066e0aac53b7c8",
@@ -650,11 +657,11 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
-      "discoveredAt": "2026-12-26T03:45:59.011Z",
+      "discoveredAt": "2026-12-27T03:19:40.678Z",
       "verification": "search-result",
       "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-26T03:45:59.011Z"
+      "detailFailure": "来源 robots.txt 不允许自动读取此路径",
+      "detailAttemptedAt": "2026-12-27T03:19:40.678Z"
     },
     {
       "id": "e7561d3bb42f20de8b",
@@ -670,11 +677,29 @@
       "sourceLabel": "猎聘",
       "sourceType": "招聘平台",
       "url": "https://m.liepin.com/company/3550247/",
-      "discoveredAt": "2026-12-26T03:45:59.011Z",
+      "discoveredAt": "2026-12-27T03:19:40.678Z",
       "verification": "search-result",
       "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-26T03:45:59.011Z"
+      "detailFailure": "未取得单一职位的公司、职责及要求；可能是动态页面或汇总页",
+      "extractionNotes": {
+        "title": "远景科技集团",
+        "headings": [
+          "混塔检测工程师（三方合同）【薪酬面议】\n\n2-3k",
+          "混塔维修工程师（三方合同）【薪酬面议】\n\n2-3k",
+          "公司地址",
+          "热门招聘官",
+          "混塔检测工程师（三方合同）【薪酬面议】\n\n2-3k",
+          "混塔维修工程师（三方合同）【薪酬面议】\n\n2-3k",
+          "机械结构设计（三方合同）【薪酬面议】\n\n2-3k",
+          "混塔维修工程师【薪资面议，三方岗位】\n\n1-2k",
+          "质量检验员【薪资面议】\n\n1-2k",
+          "采购工程师【多个品类/薪酬面议】\n\n1-2k",
+          "机械结构设计【薪资面议，三方岗位】\n\n1-2k",
+          "二线暖通运维\n\n1-2k"
+        ],
+        "pageKind": "insufficient-structured-fields"
+      },
+      "detailAttemptedAt": "2026-12-27T03:19:40.678Z"
     },
     {
       "id": "750276965ec9092f08",
@@ -784,7 +809,7 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-26T03:45:59.011Z",
+  "searchUpdatedAt": "2026-12-27T03:19:40.678Z",
   "warnings": [],
   "stats": {
     "discovered": 7,
