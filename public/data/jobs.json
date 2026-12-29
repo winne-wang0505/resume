@@ -25,17 +25,17 @@
     },
     "liepin": {
       "name": "猎聘",
-      "attempts": 100,
+      "attempts": 101,
       "successes": 37,
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "failures": {
         "fields": 23,
         "network": 28,
-        "robots": 12
+        "robots": 13
       },
-      "lastAttemptAt": "2026-12-27T03:19:40.678Z",
-      "lastFailureKind": "fields",
-      "cooldownUntil": "2026-12-29T03:19:40.678Z",
+      "lastAttemptAt": "2026-12-29T05:14:15.166Z",
+      "lastFailureKind": "robots",
+      "cooldownUntil": "2026-12-31T05:14:15.166Z",
       "lastSuccessAt": "2026-12-21T03:00:57.045Z"
     },
     "apple": {
@@ -172,8 +172,8 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-28",
-    "requests": 7,
+    "day": "2026-12-29",
+    "requests": 20,
     "limit": 24
   },
   "coverage": {
@@ -182,13 +182,68 @@
     "regions": 2,
     "pagesLimit": 2,
     "plannedFirstPages": 14,
-    "requestsThisRun": 7,
-    "dailyRemaining": 17,
-    "partial": true,
-    "paginationRequests": 0,
+    "requestsThisRun": 20,
+    "dailyRemaining": 4,
+    "partial": false,
+    "paginationRequests": 6,
     "queryLog": [
       {
-        "role": "商业",
+        "role": "FDE",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 17,
+        "unseenResults": 17,
+        "newLinks": 2
+      },
+      {
+        "role": "FDE",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 8,
+        "unseenResults": 8,
+        "newLinks": 0
+      },
+      {
+        "role": "产品运营",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 2,
+        "unseenResults": 2,
+        "newLinks": 2
+      },
+      {
+        "role": "产品运营",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 0,
+        "unseenResults": 0,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 7,
+        "unseenResults": 7,
+        "newLinks": 1
+      },
+      {
+        "role": "数据",
         "region": "香港",
         "page": 1,
         "sources": [
@@ -199,36 +254,14 @@
         "newLinks": 0
       },
       {
-        "role": "FDE",
-        "region": "香港",
+        "role": "分析",
+        "region": "内地",
         "page": 1,
         "sources": [
-          "OfferToday"
+          "猎聘"
         ],
-        "results": 6,
-        "unseenResults": 6,
-        "newLinks": 0
-      },
-      {
-        "role": "产品运营",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 1,
-        "unseenResults": 1,
-        "newLinks": 0
-      },
-      {
-        "role": "数据",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 9,
-        "unseenResults": 9,
+        "results": 8,
+        "unseenResults": 8,
         "newLinks": 0
       },
       {
@@ -238,8 +271,19 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 12,
-        "unseenResults": 12,
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 15,
+        "unseenResults": 15,
         "newLinks": 0
       },
       {
@@ -249,8 +293,19 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 17,
-        "unseenResults": 17,
+        "results": 19,
+        "unseenResults": 19,
+        "newLinks": 0
+      },
+      {
+        "role": "交付",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 16,
+        "unseenResults": 16,
         "newLinks": 0
       },
       {
@@ -260,18 +315,126 @@
         "sources": [
           "OfferToday"
         ],
+        "results": 10,
+        "unseenResults": 10,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "内地",
+        "page": 1,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 10,
+        "unseenResults": 10,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 10,
+        "unseenResults": 10,
+        "newLinks": 0
+      },
+      {
+        "role": "分析",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 14,
+        "unseenResults": 14,
+        "newLinks": 0
+      },
+      {
+        "role": "策略",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 20,
+        "unseenResults": 20,
+        "newLinks": 0
+      },
+      {
+        "role": "交付",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
         "results": 15,
         "unseenResults": 15,
+        "newLinks": 0
+      },
+      {
+        "role": "商业",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 16,
+        "unseenResults": 16,
+        "newLinks": 0
+      },
+      {
+        "role": "FDE",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 15,
+        "unseenResults": 13,
+        "newLinks": 0
+      },
+      {
+        "role": "数据",
+        "region": "内地",
+        "page": 2,
+        "sources": [
+          "猎聘"
+        ],
+        "results": 13,
+        "unseenResults": 13,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-28T03:49:59.824Z",
+  "updatedAt": "2026-12-29T05:14:15.166Z",
   "mode": "enriched",
   "jobs": [],
   "leads": [
+    {
+      "id": "a161066e0aac53b7c8",
+      "title": "【上海 运营经理（游戏/区块链）招聘】-上海游幕网络科技有限公司上海招聘信息-猎聘",
+      "company": null,
+      "region": "内地",
+      "searchGroup": "产品运营",
+      "category": "待核实",
+      "city": null,
+      "skills": [],
+      "description": "猜你喜欢: 创新业务招聘 · 游戏运营（产品运营） · 运营经理（游戏/区块链） 20-40k · 上海-徐汇区 1-3年 本科 招1人 12月7日更新 · 聊一聊 · 收藏 · 微信分享扫码 ·…",
+      "source": "www.liepin.com",
+      "sourceLabel": "猎聘",
+      "sourceType": "招聘平台",
+      "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
+      "discoveredAt": "2026-12-29T05:14:15.166Z",
+      "verification": "search-result",
+      "demo": false,
+      "detailFailure": "来源 robots.txt 不允许自动读取此路径",
+      "detailAttemptedAt": "2026-12-29T05:14:15.166Z"
+    },
     {
       "id": "ce4eabf8addbed6b3b",
       "url": "https://www.liepin.com/job/1986710373.shtml",
@@ -525,27 +688,6 @@
       "retained": true
     },
     {
-      "id": "a161066e0aac53b7c8",
-      "title": "【上海 运营经理（游戏/区块链）招聘】-上海游幕网络科技有限公司上海招聘信息-猎聘",
-      "company": null,
-      "region": "内地",
-      "searchGroup": "产品运营",
-      "category": "待核实",
-      "city": null,
-      "skills": [],
-      "description": "猜你喜欢: 创新业务招聘 · 游戏运营（产品运营） · 运营经理（游戏/区块链） 20-40k · 上海-徐汇区 1-3年 本科 招1人 12月7日更新 · 聊一聊 · 收藏 · 微信分享扫码 ·…",
-      "source": "www.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "url": "https://www.liepin.com/job/1985818873.shtml?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%402_85818873%3A1%3Agw.2e29d439-594391065",
-      "discoveredAt": "2026-12-27T03:19:40.678Z",
-      "verification": "search-result",
-      "demo": false,
-      "detailFailure": "来源 robots.txt 不允许自动读取此路径",
-      "detailAttemptedAt": "2026-12-27T03:19:40.678Z",
-      "retained": true
-    },
-    {
       "id": "e7561d3bb42f20de8b",
       "title": "【远景科技集团招聘】-猎聘",
       "company": null,
@@ -611,51 +753,34 @@
       },
       "detailAttemptedAt": "2026-12-21T03:00:57.045Z",
       "retained": true
-    },
-    {
-      "id": "3ebddc577d01302a2f",
-      "title": "【千舟资本招聘】-猎聘",
-      "company": null,
-      "region": "内地",
-      "searchGroup": "交付",
-      "category": "待核实",
-      "city": null,
-      "skills": [],
-      "description": "千舟集团成立并扎根于上海，旗下主要有千舟置业、千舟企服和千舟资本等品牌，主要业务分为自持物业租赁、综合设施管理及投资咨询三大业务板块，提供包括房地产开发、房地产评估、企业服务、物业维修改造、及资产评估、收…",
-      "source": "m.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "url": "https://m.liepin.com/company/21405447/",
-      "discoveredAt": "2026-12-14T11:28:25.227Z",
-      "verification": "search-result",
-      "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z",
-      "retained": true
-    },
-    {
-      "id": "f81e420474e7d20f99",
-      "title": "【凌博科技】_凌博科技招聘-猎聘",
-      "company": null,
-      "region": "内地",
-      "searchGroup": "数据",
-      "category": "待核实",
-      "city": null,
-      "skills": [],
-      "description": "凌博科技招聘专场进行时 · 10万起 · 全国 学历不限 经验不限 · 汇聚众多行业名企 · 领导好 发展空间大 五险一金 · 本期新增1005个职位 · 深圳市瑞凯诺科技有限公司 · 【 深圳-大冲…",
-      "source": "www.liepin.com",
-      "sourceLabel": "猎聘",
-      "sourceType": "招聘平台",
-      "url": "https://www.liepin.com/s/53d5d44d98e248e29e1505bf50956f3c/",
-      "discoveredAt": "2026-12-14T11:28:25.227Z",
-      "verification": "search-result",
-      "demo": false,
-      "detailFailure": "来源访问超时",
-      "detailAttemptedAt": "2026-12-14T11:28:25.227Z",
-      "retained": true
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "id": "e25cdd891b5030bd04",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://m.liepin.com/",
+      "reason": "招聘平台首页"
+    },
+    {
+      "id": "d141980605f9438511",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://campus.liepin.com/",
+      "reason": "招聘平台首页"
+    },
+    {
+      "id": "33faf3cbf7a41bd35c",
+      "title": "【猎聘】-招聘_找工作_求职_企业招人平台",
+      "url": "https://www.liepin.com/",
+      "reason": "招聘平台首页"
+    },
+    {
+      "id": "d92b97c166e8b6c797",
+      "title": "【招聘信息_人才网招聘信息】-猎聘",
+      "url": "https://www.liepin.com/zhaopin/",
+      "reason": "搜索结果或岗位汇总页"
+    }
+  ],
   "searchPreferences": {
     "role": "产品运营、数据、分析、策略、交付、商业、FDE",
     "sourceMode": "standard",
@@ -667,14 +792,14 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-28T03:49:59.824Z",
+  "searchUpdatedAt": "2026-12-29T05:14:15.166Z",
   "warnings": [],
   "stats": {
-    "discovered": 0,
-    "detailAttempts": 0,
+    "discovered": 5,
+    "detailAttempts": 1,
     "detailSuccess": 0,
-    "pending": 8,
-    "excluded": 0,
+    "pending": 6,
+    "excluded": 4,
     "activePool": 0,
     "historyRetained": 0,
     "historyRechecked": 0,
