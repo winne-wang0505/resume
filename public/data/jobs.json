@@ -172,7 +172,7 @@
     }
   },
   "searchUsage": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "requests": 7,
     "limit": 24
   },
@@ -187,17 +187,6 @@
     "partial": true,
     "paginationRequests": 0,
     "queryLog": [
-      {
-        "role": "FDE",
-        "region": "香港",
-        "page": 1,
-        "sources": [
-          "OfferToday"
-        ],
-        "results": 8,
-        "unseenResults": 8,
-        "newLinks": 0
-      },
       {
         "role": "产品运营",
         "region": "香港",
@@ -216,8 +205,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 11,
-        "unseenResults": 11,
+        "results": 9,
+        "unseenResults": 9,
         "newLinks": 0
       },
       {
@@ -227,8 +216,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 12,
-        "unseenResults": 12,
+        "results": 7,
+        "unseenResults": 7,
         "newLinks": 0
       },
       {
@@ -238,8 +227,8 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 17,
-        "unseenResults": 17,
+        "results": 16,
+        "unseenResults": 16,
         "newLinks": 0
       },
       {
@@ -260,15 +249,26 @@
         "sources": [
           "OfferToday"
         ],
-        "results": 13,
-        "unseenResults": 13,
+        "results": 15,
+        "unseenResults": 15,
+        "newLinks": 0
+      },
+      {
+        "role": "FDE",
+        "region": "香港",
+        "page": 1,
+        "sources": [
+          "OfferToday"
+        ],
+        "results": 8,
+        "unseenResults": 8,
         "newLinks": 0
       }
     ],
     "discoveryPages": 0,
     "discoveredChildren": 0
   },
-  "updatedAt": "2026-12-30T04:04:13.444Z",
+  "updatedAt": "2026-12-31T04:14:51.929Z",
   "mode": "enriched",
   "jobs": [],
   "leads": [
@@ -625,7 +625,7 @@
     "experienceLevel": "",
     "legacyInput": true
   },
-  "searchUpdatedAt": "2026-12-30T04:04:13.444Z",
+  "searchUpdatedAt": "2026-12-31T04:14:51.929Z",
   "warnings": [],
   "stats": {
     "discovered": 0,
